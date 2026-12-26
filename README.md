@@ -394,7 +394,7 @@ Please read these before relying on any output:
 * Upload a CSV to score a whole class and export a ranked list
 * Compare against other models (Random Forest, Gradient Boosting) on noisier data
 * Add automated tests for the API and a CI check for model loading
-* Multi-language support
+* Multi-language support system
 
 ---
 
