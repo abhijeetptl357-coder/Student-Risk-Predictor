@@ -398,7 +398,7 @@ Please read these before relying on any output:
 
 ---
 
-## 👥 Team
+## 👥 contributors
 
 * **Abhijeet Patil** — [github.com/abhijeetptl357-coder](https://github.com/abhijeetptl357-coder)
 * **Sneha Patel** — [github.com/spprobit](https://github.com/spprobit)
